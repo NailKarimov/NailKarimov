@@ -15,7 +15,7 @@ metrics.
 | **Programming languages** | TypeScript · Python · Java · C# · Go · Kotlin · SQL · PHP |
 | **Testing** | UI and mobile · REST, GraphQL, gRPC, WebSocket, MCP · device protocols (Modbus RTU/TCP, SunSpec, OCPP 1.6 and 2.0.1) · energy control laws · contracts · databases · security · accessibility · performance and load · chaos · BDD |
 | **Standards** | ISO/IEC/IEEE 29119 · ISO/IEC 25010 · WCAG 2.2 AA / EN 301 549 · OWASP API Top 10 · OAuth 2.0 · Core Web Vitals · Modbus · SunSpec · OCPP · IEC 61851-1 |
-| **Portfolio** | 16 repositories, all in GitHub Actions with published reports. [Testing map](testing-map.md) ([interactive](https://nailkarimov.github.io/api-test-automation/testing-map.html)) · [toolbox](https://nailkarimov.github.io/api-test-automation/toolbox.html) |
+| **Portfolio** | 17 repositories (16 projects and a starter template), all in GitHub Actions with published reports. [Testing map](testing-map.md) ([interactive](https://nailkarimov.github.io/api-test-automation/testing-map.html)) · [toolbox](https://nailkarimov.github.io/api-test-automation/toolbox.html) |
 
 ## How every project is built
 
